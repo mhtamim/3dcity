@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kota Nalar</title>
+<meta name="claude:search" content="Kota Nalar adalah game 3D dunia terbuka berbahasa Indonesia untuk belajar matematika, logika, berpikir komputasional, dan STEM. Pemain menjelajahi kota pesisir dengan mobil atau berjalan kaki, memakai minimap berkoordinat, menyelesaikan 9 misi utama dan misi sampingan, serta menghindari patroli saat tingkat siaga naik. Educational open-world driving game, city sandbox, math and coding puzzles.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl" aria-label="Kota Nalar"></canvas>
+
+<div id="hud" hidden>
+  <section id="obj" aria-live="polite"><h2></h2><p></p><div id="objx"></div></section>
+  <section id="stat">
+    <div id="siaga" title="Tingkat siaga"></div>
+    <div id="cash"></div>
+    <div id="lvl"><span></span><i><b></b></i></div>
+  </section>
+  <section id="mini"><canvas id="mm" width="420" height="420"></canvas><p id="pos"></p></section>
+  <section id="speed" hidden><p id="spn">0</p><p id="spu">km/jam</p><p id="spm"></p><i><b id="nos"></b></i></section>
+  <div id="timer" hidden></div>
+  <div id="bust" hidden><span>Patroli mendekat, jangan berhenti</span><i><b></b></i></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="prompt" hidden></div>
+  <div id="phoneBtn" class="row"><button id="bMap" type="button">Peta</button><button id="bPhone" type="button">Ponsel</button><button id="bCar" type="button">Mobil</button></div>
+  <div id="touch" hidden>
+    <div id="stick"><i></i></div>
+    <div id="pads"><button data-k="act" type="button">Aksi</button><button data-k="enter" type="button" id="pE">Naik</button><button data-k="hand" type="button" id="pH">Lompat</button><button data-k="nitro" type="button" id="pN">Lari</button></div>
+  </div>
+</div>
+
+<div id="talk" hidden><canvas id="face" width="192" height="192"></canvas><div><h3></h3><p></p></div><button type="button">Lanjut</button></div>
+<div id="panel" hidden></div>
+<div id="phone" hidden></div>
+<div id="bigmap" hidden></div>
+<div id="fade"></div>
+
+<main id="title">
+  <div id="logo"><h1>Kota <br>Nalar</h1><p>Jelajahi kota, pecahkan masalahnya.</p></div>
+  <form id="start">
+    <p id="load"><i><b></b></i><span>Menyiapkan kota</span></p>
+    <div id="opts" hidden>
+      <button id="go2" type="button" hidden>Lanjutkan permainan</button>
+      <label for="nm">Nama kurir</label><input id="nm" maxlength="16" autocomplete="off" placeholder="Tulis namamu">
+      <fieldset id="av"><legend>Penampilan</legend></fieldset>
+      <fieldset id="lv"><legend>Jenjang soal</legend></fieldset>
+      <button id="go" type="submit">Mulai bertualang</button>
+    </div>
+  </form>
+</main>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
